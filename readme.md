@@ -23,6 +23,9 @@ Adam P. Goucher는 AI의 도움을 받아 완전한 2차 산술 $Z_2$의 증명�
 
 **네 편 모두 ChatGPT 6.2 Astra가 작성했다.** 나는 원래의 Lean 증명을 읽는 데 참고가 되도록 이 자료를 공개한다. 나 자신도 논증의 세부를 모두 이해한다고 장담할 수 없고, 원본 없이 이 해설만으로 논증을 따라갈 수 있는지도 확언하기 어렵다.
 
+또한 continuation-passing style(CPS)과 continuation의 개념을 설명해 주고, 내가 재구성한 보조 타입 체계의 정의에 대해 의견을 주신 [문순원(Soonwon Moon)](https://sf.snu.ac.kr/soonwon.moon/) ([GitHub](https://github.com/damhiya)) 씨에게 감사드린다. 해당 논의는 Lean 형식화에 담긴 수학적 내용을 판독하는 데 도움이 되었다.
+
+
 | 한국어판 | 읽는 방법 |
 | --- | --- |
 | **Goucher-BM4-Upper-Outline** · [PDF](Goucher-BM4-Upper-Outline-KO.pdf) · [Markdown](Goucher-BM4-Upper-Outline-KO.md) | **증명의 흐름을 보려면 이 문서의 1절부터 읽기를 권한다.** 생성된 BM4 행렬의 엄격한 전개 순서 $B$가 정렬이라고 가정한다. 재귀적 선형순서 $R$의 최소 원소 원리에 대한 $Z_2$-증명을 프로그램으로 번역한다. 가능한 실행들로부터 유한 $R$-하강열에 순위를 매기고, 이를 이용해 $R$을 $B$의 유계 시작구간에 매장한다. 이러한 $R$들의 순서형의 상한을 취하면 $\lvert Z_2\rvert_{\mathrm{WO}}\le\mathrm{otp}(B)$를 얻는다. |
