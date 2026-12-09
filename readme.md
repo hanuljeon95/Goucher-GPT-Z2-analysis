@@ -6,6 +6,8 @@ Adam P. Goucher’s AI-assisted Lean proof identifies the proof-theoretic ordina
 
 **ChatGPT 6.2 Astra wrote all four notes.** I am sharing them as a companion to the Lean source. My own understanding of the argument is incomplete, and I cannot guarantee that the notes can be read on their own.
 
+I would also like to thank [Soonwon Moon](https://sf.snu.ac.kr/soonwon.moon/) ([GitHub](https://github.com/damhiya)) for explaining continuation-passing style and the notion of continuations to me, and for providing feedback on my reconstruction of the definitions of the auxiliary type system. These discussions were helpful in deciphering the mathematical content of the Lean formalization.
+
 ## Reading guide
 
 | English edition | How to read it |
